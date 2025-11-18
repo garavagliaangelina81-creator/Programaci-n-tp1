@@ -1,5 +1,5 @@
 public class Utilidades {
-    // MÉTODO: Ordenar estudiantes por apellido (Selection Sort)
+    // metodo: Ordenar estudiantes por apellido (Selection Sort)
 public static Estudiante[] ordenarEstudiantesPorApellido(Estudiante[] estudiantes) {
     if (estudiantes == null || estudiantes.length == 0) return estudiantes;
 

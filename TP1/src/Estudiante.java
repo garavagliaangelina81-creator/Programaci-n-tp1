@@ -51,9 +51,9 @@ public class Estudiante extends Persona implements miembroUniversidad {
                 '}';
     }
 
-    // =========================================================
-    // 💡 MÉTODO RECURSIVO para calcular el promedio académico
-    // =========================================================
+    
+    //  MÉTODO RECURSIVO para calcular el promedio académico
+    
     public static double calcularPromedioRecursivo(Materia[] materias, int indice) {
         if (materias == null || materias.length == 0) return 0.0;
         if (indice == materias.length - 1) {
@@ -70,9 +70,9 @@ public class Estudiante extends Persona implements miembroUniversidad {
         return suma / materias.size();
     }
 
-    // =========================================================
-    // 🧮 MÉTODO ITERATIVO para calcular el promedio académico
-    // =========================================================
+    
+    // MÉTODO ITERATIVO para calcular el promedio académico
+
     public double calcularPromedioIterativo() {
         if (materias == null || materias.isEmpty()) return 0.0;
         double suma = 0;
